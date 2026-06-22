@@ -1,0 +1,38 @@
+{
+  "name": "reel-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "api": "tsx watch src/api/server.ts",
+    "worker": "tsx watch src/worker/index.ts",
+    "studio": "remotion studio remotion/src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.482",
+    "@remotion/cli": "4.0.482",
+    "@remotion/renderer": "4.0.482",
+    "@remotion/transitions": "4.0.482",
+    "better-sqlite3": "^11.3.0",
+    "bullmq": "^5.7.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.0",
+    "nanoid": "^5.0.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "remotion": "4.0.482",
+    "sharp": "^0.33.0",
+    "smartcrop-sharp": "^2.0.6",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.0",
+    "@types/cors": "^2.8.0",
+    "@types/express": "^4.17.0",
+    "@types/node": "^20.12.0",
+    "@types/react": "^18.3.0",
+    "tsx": "^4.10.0",
+    "typescript": "^5.4.0"
+  }
+}

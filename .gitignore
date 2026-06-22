@@ -1,0 +1,7 @@
+node_modules
+data/output
+data/uploads
+data/*.db
+data/*.db-*
+.env
+*.log
